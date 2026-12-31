@@ -1,0 +1,98 @@
+[
+  {
+    "doc_id": "PUB-GEN-001",
+    "filename": "company_overview.md",
+    "title": "Company Overview & Mission",
+    "role": "public",
+    "department": "General",
+    "version": "v1.0"
+  },
+  {
+    "doc_id": "PUB-GEN-002",
+    "filename": "public_holidays_2027.md",
+    "title": "Official Public Holidays 2027",
+    "role": "public",
+    "department": "HR",
+    "version": "v1.0"
+  },
+  {
+    "doc_id": "PUB-IT-003",
+    "filename": "guest_wifi_guide.md",
+    "title": "Guest Wi-Fi Access Guide",
+    "role": "public",
+    "department": "IT",
+    "version": "v1.1"
+  },
+  {
+    "doc_id": "POL-HR-001",
+    "filename": "annual_leave_policy.md",
+    "title": "Annual and Sick Leave Policy 2027",
+    "role": "employee",
+    "department": "HR",
+    "version": "v1.2"
+  },
+  {
+    "doc_id": "POL-HR-002",
+    "filename": "travel_reimbursement_policy.md",
+    "title": "Business Travel & Expense Reimbursement",
+    "role": "employee",
+    "department": "HR",
+    "version": "v1.0"
+  },
+  {
+    "doc_id": "POL-HR-003",
+    "filename": "hybrid_work_policy.md",
+    "title": "Hybrid & Remote Work Guidelines",
+    "role": "employee",
+    "department": "HR",
+    "version": "v1.1"
+  },
+  {
+    "doc_id": "SOP-IT-001",
+    "filename": "onboarding_laptop_setup.md",
+    "title": "New Hire Laptop & SSO Setup",
+    "role": "employee",
+    "department": "IT",
+    "version": "v2.0"
+  },
+  {
+    "doc_id": "SOP-IT-002",
+    "filename": "vpn_setup_guide.md",
+    "title": "Corporate VPN Setup & Usage",
+    "role": "employee",
+    "department": "IT",
+    "version": "v1.4"
+  },
+  {
+    "doc_id": "SOP-IT-003",
+    "filename": "it_error_codes_reference.md",
+    "title": "Internal IT Error Code Reference",
+    "role": "employee",
+    "department": "IT",
+    "version": "v1.3"
+  },
+  {
+    "doc_id": "POL-FIN-004",
+    "filename": "manager_bonus_guidelines.md",
+    "title": "Executive & Manager Bonus Pool Guidelines",
+    "role": "manager",
+    "department": "Finance",
+    "version": "v1.0"
+  },
+  {
+    "doc_id": "POL-HR-008",
+    "filename": "salary_band_matrix.md",
+    "title": "2027 Engineering Salary Band Matrix",
+    "role": "manager",
+    "department": "HR",
+    "version": "v1.0"
+  },
+  {
+    "doc_id": "POL-HR-009",
+    "filename": "pip_sop_managers.md",
+    "title": "Performance Improvement Plan (PIP) SOP",
+    "role": "manager",
+    "department": "HR",
+    "version": "v1.0"
+  }
+]

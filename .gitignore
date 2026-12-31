@@ -1,0 +1,6 @@
+.env
+__pycache__/
+.venv/
+node_modules/
+qdrant_storage/
+.DS_Store
