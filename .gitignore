@@ -4,3 +4,4 @@ __pycache__/
 node_modules/
 qdrant_storage/
 .DS_Store
+logs/
